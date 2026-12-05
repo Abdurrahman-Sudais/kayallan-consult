@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowUpRight, Mail, MapPin, Phone, PhoneCall } from 'lucide-react'
 import Instagram from '@/components/InstagramIcon'
 import PageHero from '@/components/PageHero'
 import EnquiryForm from '@/components/EnquiryForm'
@@ -8,12 +8,13 @@ import { site, waMessages, whatsappWith } from '@/lib/site'
 
 export const metadata: Metadata = {
   title: 'Contact',
-  description: `Get in touch with ${site.name}: WhatsApp ${site.phone}, ${site.address.line1}, ${site.address.line2}, London ${site.address.postcode}.`,
+  description: `Get in touch with ${site.name}: WhatsApp ${site.phone}, landline ${site.landline}, ${site.address.line1}, ${site.address.line2}, London ${site.address.postcode}.`,
 }
 
 export default function ContactPage() {
   const rows = [
-    { icon: Phone, label: 'Call or WhatsApp', value: site.phone, href: site.phoneHref },
+    { icon: Phone, label: 'Mobile & WhatsApp', value: site.phone, href: site.phoneHref },
+    { icon: PhoneCall, label: 'Landline', value: site.landline, href: site.landlineHref },
     { icon: Mail, label: 'Email', value: site.email, href: `mailto:${site.email}` },
     { icon: Instagram, label: 'Instagram', value: site.instagram, href: site.instagramHref },
     {

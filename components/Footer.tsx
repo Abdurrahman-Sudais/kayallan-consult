@@ -52,9 +52,14 @@ export default function Footer() {
                 </li>
                 <li className="flex gap-3">
                   <Phone className="mt-0.5 h-4 w-4 shrink-0 text-sun" />
-                  <a href={site.phoneHref} className="link-underline">
-                    {site.phone}
-                  </a>
+                  <span className="flex flex-col gap-1">
+                    <a href={site.phoneHref} className="link-underline self-start">
+                      {site.phone} <span className="text-white/50">(mobile)</span>
+                    </a>
+                    <a href={site.landlineHref} className="link-underline self-start">
+                      {site.landline} <span className="text-white/50">(landline)</span>
+                    </a>
+                  </span>
                 </li>
                 <li className="flex gap-3">
                   <Mail className="mt-0.5 h-4 w-4 shrink-0 text-sun" />

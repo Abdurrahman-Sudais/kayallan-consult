@@ -126,6 +126,9 @@ export default function Navbar() {
                 <a href={site.phoneHref} className="block text-white">
                   {site.phone}
                 </a>
+                <a href={site.landlineHref} className="block text-white">
+                  {site.landline}
+                </a>
                 <a href={`mailto:${site.email}`} className="block">
                   {site.email}
                 </a>
