@@ -84,6 +84,10 @@ export default function Footer() {
             Ofsted registered · {site.ofsted} · © {new Date().getFullYear()} {site.name}
           </p>
         </div>
+        <p className="mt-6 text-[12px] leading-relaxed text-white/40">
+          {site.company.name} is a company registered in England &amp; Wales, company no. {site.company.number}. Registered office:{' '}
+          {site.address.line1}, {site.address.line2}, {site.address.city} {site.address.postcode}.
+        </p>
       </div>
     </footer>
   )

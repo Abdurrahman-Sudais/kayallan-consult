@@ -14,6 +14,7 @@ export const site = {
   instagram: '@alaykayy',
   instagramHref: 'https://instagram.com/alaykayy',
   ofsted: '2872792',
+  company: { name: 'Kayallan Consult Ltd', number: '17015056' },
   address: {
     line1: '206 Harvard House',
     line2: 'Doddington Grove',
@@ -144,3 +145,11 @@ export const gallery = [
   { src: '/images/g-8.jpg', alt: 'Children running and laughing outside', tag: 'Outdoors', w: 1200, h: 1500 },
   { src: '/images/g-9.jpg', alt: 'A baby enjoying a snack', tag: 'Play', w: 1200, h: 1200 },
 ]
+
+// Public URL of the site. Set NEXT_PUBLIC_SITE_URL once a domain is bought;
+// until then, Vercel's own production address is used automatically.
+export const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  process.env.URL || // set automatically by Netlify
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3000')
+).replace(/\/$/, '')

@@ -5,7 +5,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import WhatsAppFloat from '@/components/WhatsAppFloat'
 import SmoothScroll from '@/components/motion/SmoothScroll'
-import { site } from '@/lib/site'
+import { site, siteUrl } from '@/lib/site'
 
 const fraunces = Fraunces({
   subsets: ['latin'],
@@ -22,7 +22,7 @@ const manrope = Manrope({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
+  metadataBase: new URL(siteUrl),
   title: {
     default: `${site.name} | Ofsted-registered childcare & consultancy in South London`,
     template: `%s · ${site.name}`,
