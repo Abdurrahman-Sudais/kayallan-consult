@@ -36,6 +36,28 @@ export const metadata: Metadata = {
   },
 }
 
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'ChildCare',
+  name: site.name,
+  legalName: site.company.name,
+  url: siteUrl,
+  logo: `${siteUrl}/icon.png`,
+  image: `${siteUrl}/icon.png`,
+  description: site.description,
+  telephone: site.phone,
+  email: site.email,
+  founder: { '@type': 'Person', name: site.founder },
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: `${site.address.line1}, ${site.address.line2}`,
+    addressLocality: site.address.city,
+    postalCode: site.address.postcode,
+    addressCountry: 'GB',
+  },
+  sameAs: [site.instagramHref],
+}
+
 export const viewport: Viewport = {
   themeColor: '#FAF6EE',
 }
@@ -44,6 +66,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-GB" className={`${fraunces.variable} ${manrope.variable}`}>
       <body>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:text-white">
           Skip to content
         </a>
