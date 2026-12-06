@@ -11,7 +11,7 @@ import { childcareProgrammes, everyDay } from '@/lib/site'
 
 export const metadata: Metadata = {
   title: 'Childcare',
-  description: 'Ofsted-registered Early Years care (0–5), After School Care and Holiday Club in South London. Book a visit today.',
+  description: 'Ofsted-registered childcare for ages 0–16 in South London: Early Years, After School Care and Holiday Club. Book a visit today.',
 }
 
 const masks = ['rounded-tr-[999px]', 'rounded-full', 'rounded-[999px_999px_32px_32px]']
@@ -23,7 +23,7 @@ export default function ChildcarePage() {
         kicker="Childcare"
        
         title={['A second home,\nfull of ', { text: 'discovery.', accent: true }]}
-        intro="Warm, safe and engaging care where children learn, play and grow, with nutritious meals, caring staff and a setting built around them."
+        intro="Warm, safe and engaging care for children from birth to 16, where they learn, play and grow, with nutritious meals, caring staff and a setting built around them."
       />
 
       <section className="container-site space-y-24 pb-28 sm:space-y-36 sm:pb-36">

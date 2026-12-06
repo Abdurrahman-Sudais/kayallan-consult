@@ -40,7 +40,7 @@ export default function HomePage() {
             />
             <Reveal delay={0.5}>
               <p className="mt-8 max-w-[30rem] text-[18px] leading-relaxed text-ink-muted sm:text-[19px]">
-                Ofsted-registered childcare that gives you real peace of mind, and expert consultancy that helps nurseries,
+                Ofsted-registered childcare for ages 0 to 16 that gives you real peace of mind, and expert consultancy that helps nurseries,
                 schools and small businesses grow.
               </p>
             </Reveal>
@@ -60,7 +60,7 @@ export default function HomePage() {
               <dl className="mt-14 grid max-w-md grid-cols-3 gap-6 border-t border-line pt-6">
                 {[
                   ['Ofsted', 'Registered setting'],
-                  ['0–5', 'Early years care'],
+                  ['0–16', 'Ages we care for'],
                   ['Meals', 'Included every day'],
                 ].map(([k, v]) => (
                   <div key={v}>

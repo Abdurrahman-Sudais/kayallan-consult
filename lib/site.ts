@@ -3,7 +3,7 @@ export const site = {
   shortName: 'Kayallan',
   tagline: 'Consulting today. Nurturing tomorrow.',
   description:
-    'Ofsted-registered childcare and expert consultancy in South London. Early Years (0–5), After School Care and Holiday Club for families, plus business, policy and compliance support for nurseries, schools and small businesses.',
+    'Ofsted-registered childcare for children aged 0 to 16, and expert consultancy, in South London. Early Years, After School Care and Holiday Club for families, plus business, policy and compliance support for nurseries, schools and small businesses.',
   founder: 'Kay Freeman Alan',
   phone: '+44 7392 845816',
   phoneHref: 'tel:+447392845816',
@@ -52,7 +52,7 @@ export const childcareProgrammes = [
   {
     slug: 'after-school',
     title: 'After School Care',
-    age: 'School age',
+    age: 'Ages 5–16',
     image: '/images/after-school.jpg',
     summary:
       'A calm, friendly place to land after the school day, with homework time, healthy snacks and plenty of play.',
@@ -61,7 +61,7 @@ export const childcareProgrammes = [
   {
     slug: 'holiday-club',
     title: 'Holiday Club',
-    age: 'School holidays',
+    age: 'Ages 5–16 · school holidays',
     image: '/images/holiday-club.jpg',
     summary:
       'Themed weeks full of arts, games and new friends, so the holidays are fun for children and easy for parents.',
@@ -118,7 +118,7 @@ export const faqs = [
   },
   {
     q: 'What ages do you care for?',
-    a: 'Our Early Years care is for children aged 0–5. After School Care and Holiday Club are for school-age children.',
+    a: 'We care for children from birth right up to 16. Babies, toddlers and pre-schoolers (0–5) join our Early Years care, and school-age children (5–16) join After School Care and Holiday Club.',
   },
   {
     q: 'Are meals included?',
